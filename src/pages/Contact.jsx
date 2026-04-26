@@ -9,11 +9,11 @@ function Contact() {
         <p className="mb-3">📱 WhatsApp: +94 76 004 7549</p>
 
         <p className="mb-3">
-          📧 Email: piyumisenevirathna85@gmail.com
+          Email: piyumisenevirathna85@gmail.com
         </p>
 
         <p className="mb-3">
-          💼 LinkedIn: 
+          LinkedIn: 
           <a 
             href="https://www.linkedin.com/in/piyumi-senevirathna" 
             target="_blank" 
@@ -24,9 +24,9 @@ function Contact() {
         </p>
 
         <p>
-          🐙 GitHub:
+          GitHub:
           <a 
-            href="https://github.com/" 
+            href="https://github.com/Piyumi85" 
             target="_blank" 
             className="text-blue-300 ml-2"
           >

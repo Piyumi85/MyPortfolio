@@ -4,6 +4,7 @@ import Dashboard from "../assets/Dashboard.png";
 import Water from "../assets/Water.png";
 import cozycorner from "../assets/cozycorner.png";
 import WonderLK from "../assets/WonderLK.png";
+import Icomputers from "../assets/Icomputers.png";
 
 const projects = [
   {
@@ -11,7 +12,6 @@ const projects = [
     title: "Power BI Dashboard",
     image: Dashboard,
     tech: ["Power BI", "Data Analysis"],
-    code: "https://github.com/yourrepo",
   },
   {
     id: 2,
@@ -19,6 +19,7 @@ const projects = [
     image: Water,
     tech: ["React Native"],
     video: "/videos/Waterapp.mp4",
+    code: "https://github.com/Piyumi85/Water-intake-app",
   },
   {
     id: 3,
@@ -26,29 +27,21 @@ const projects = [
     image: cozycorner,
     tech: ["WordPress"],
     video: "/videos/cozycorner.mp4",
-    code: "https://github.com/yourrepo",
   },
   {
     id: 4,
     title: "WonderLK UI",
     image: WonderLK,
     tech: ["Figma"],
-    code: "https://www.figma.com",
+    video: "/videos/Wonderlk.mp4",
+    code: "https://www.figma.com/design/bvlO8QNNCm14hGVfH0PVLp/Untitled?node-id=0-1&t=MQ8XVr9l1Nc7u6K5-1",
   },
   {
     id: 5,
-    title: "Portfolio Website",
-    image: Dashboard,
-    tech: ["React"],
-    video: "/videos/portfolio.mp4",
-    code: "https://github.com/yourrepo",
-  },
-  {
-    id: 6,
-    title: "Mini Project",
-    image: Water,
-    tech: ["JS"],
-    code: "https://github.com/yourrepo",
+    title: "Computer Web Site (Ongoing)",
+    image: Icomputers,
+    tech: ["React","MongoDB","Express","React","Node.js"],
+    code: "https://github.com/Piyumi85/i-computers-backend",
   },
 ];
 

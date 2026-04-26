@@ -38,6 +38,10 @@ function About() {
             <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">Java</div>
             <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">Figma</div>
             <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">Git</div>
+            <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">HTML</div>
+            <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">CSS</div>
+            <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">SQL</div>
+            <div className="bg-[#1A1A2E] text-white p-4 rounded text-center">Python</div>
 
           </div>
         </div>

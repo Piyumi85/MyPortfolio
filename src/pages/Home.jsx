@@ -1,4 +1,5 @@
 import profile from "../assets/Profile.jpeg";
+import { Link } from "react-router-dom";
 
 function Home() {
   return (
@@ -15,17 +16,20 @@ function Home() {
         </p>
 
         <div className="mt-6 flex gap-5">
-          <a href="#contact" className="px-6 py-3 bg-[#708993] text-white rounded">
-            Contact Me
-          </a>
+            <Link
+                to="/contact"
+                className="px-6 py-3 bg-[#708993] text-white rounded transition duration-300 hover:bg-[#5f7c86]"
+            >
+                Contact Me
+            </Link>
 
-          <a
-            href="/CV.pdf"
-            download
-            className="px-6 py-3 border border-[#708993] text-[#708993] rounded hover:bg-[#708993] hover:text-white"
-          >
-            Download CV
-          </a>
+            <a
+                href="/CV.pdf"
+                download
+                className="px-6 py-3 border border-[#708993] text-[#708993] rounded transition duration-300 hover:bg-[#708993] hover:text-white"
+            >
+                Download CV
+            </a>
         </div>
       </div>
 
